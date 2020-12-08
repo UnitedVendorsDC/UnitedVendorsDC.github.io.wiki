@@ -9,12 +9,12 @@ Here, you will find all the needs for the website, how to move the code from the
 - "head" contains the name of the website that's being displayed in the browser and other important information;
 - "nav" navigation menu;
 - "header" background picture, name of the website, and a button "Find out more";
-- call-to-action
-- services
-- portfolio
-- aside
-- contact
-- scripts
+- "call-to-action" short about us and a link to the "about" page;
+- "services" what we do and a couple of links to the petition, report, news, and solution;
+- "portfolio" list a "vendor of the month" with links to the "vendors" page;
+- "aside" link to download the full report can be here;
+- "contact" links to the contact information can be posted here;
+- "scripts" please don't change.
 
 ## How to change it
 
