@@ -18,7 +18,7 @@ Connect to a data source that you’ve connected to before.
 In the Connect pane, under To a file, click Microsoft Excel -  to upload and connect to the the map data that is saved on your local PC. 
 Once you have uploaded the map data your screen will transition to the Data Source page, and it is where you can prepare your location data for use in Tableau.
 
-For more information about the Data Source page and some of the tasks you can perform while on it, see the topics in the Set Up Data Sources(Link opens in a new window) section.
+For more information about the Data Source page and some of the tasks you can perform while on it, see the topics in the  section.
 
 
 
