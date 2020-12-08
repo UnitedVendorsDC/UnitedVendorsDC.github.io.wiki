@@ -69,8 +69,8 @@ To add more visual detail to your map you can click Map on the taskbar and then 
 First you will need to create a Tableau Public account using the following link: https://public.tableau.com/en-us/s/
 This platform is a free data visualization software. After signing up go back to Tableau Desktop and on the main taskbar click Server and then hover to Tableau Public which is where you will save the current worksheet to Tableau Public. Before you can save, you will have to login in with your Tableau Public account credentials. 
 
-Once the workbook has been saved and we can see the live dashboard in Tableau Public we can then copy the embed code by clicking on the Share button****
-and then paste it onto the webpage which currently is located as: include folder ----> portfolio.html ---->  <!-- Map Box temporarily here -->
+Once the workbook has been saved and we can see the live dashboard in Tableau Public we can then copy the embed code by clicking on the **Share button**
+and then paste it onto the webpage which currently is located as: include folder ----> portfolio.html ----> Map Box temporarily here
 
 
 
