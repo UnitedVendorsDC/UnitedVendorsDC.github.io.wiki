@@ -30,5 +30,3 @@ _---_
 ## Where to find it 
 The path to the page is: UnitedVendorsDC.github.io/ourCoalition.html 
 The file name is ourCoalition.html (case sensitive).
-
-#Rempee 
