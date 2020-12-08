@@ -64,17 +64,17 @@ Open in editor `_includes/header.html`
 
 Change the name inside:
 
-<h1><span style="background-color: rgba(0,0,0,.5)">[Place new name here]</span></h1>
+`<h1><span style="background-color: rgba(0,0,0,.5)">[Place new name here]</span></h1>`
 
 and the English version:
 
-<p><span style="background-color: rgba(0,0,0,.5)">[Place new name here]</span></p>
+`<p><span style="background-color: rgba(0,0,0,.5)">[Place new name here]</span></p>`
 
 #### To change the button content:
 
 Insert new content inside: 
 
-<a href="#about" class="btn btn-primary btn-xl page-scroll">[New button name here]</a>
+`<a href="#about" class="btn btn-primary btn-xl page-scroll">[New button name here]</a>`
 
 ### call-to-action
 
@@ -82,13 +82,13 @@ Open in editor `_includes/call-to-action.html`
 
 Change content inside the following lines:
 
-<h2 class="section-heading">[New title goes here]</h2>
+`<h2 class="section-heading">[New title goes here]</h2>`
 
-<p class="text-faded">[English description]</p>
+`<p class="text-faded">[English description]</p>`
 
-<p class="text-faded">[Description in Spanish]</p>
+`<p class="text-faded">[Description in Spanish]</p>`
                 
-<a href="about.html" class="btn btn-default btn-xl">[Button name]</a>
+`<a href="about.html" class="btn btn-default btn-xl">[Button name]</a>`
 
 ### services
 
