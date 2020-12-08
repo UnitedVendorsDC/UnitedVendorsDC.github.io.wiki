@@ -18,26 +18,22 @@ Here, you will find all the needs for the website, how to move the code from the
 
 ## How to change it
 
-### "head" 
+### head
 Open in editor `_includes/head.html`
-- "nav"
-- "header" 
+Find the line `<title>Vendedores Unidos</title>`
+Change the content inside `<title> </title>`.
+
+
+
+### nav
+### header 
 
 To change background picture:
 - open \_sass\_base.scss
 - inside "header" change the image used in `background-image: url('../img/header_1900*1267.jpg');`
 
-- call-to-action
-- services
-- portfolio
-- aside
-- contact
-- scripts
-
-
-
-
-
-## Where to find it 
-
-##Kristina 
+### call-to-action
+### services
+### portfolio
+### aside
+### contact
