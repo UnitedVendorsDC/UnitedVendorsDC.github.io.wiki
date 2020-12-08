@@ -123,10 +123,15 @@ Change the title here:
 Each block of code contains a different service, here is an example of a block and how to modify the content:
 
 `<div class="col-lg-3 col-md-6 text-center">`
+
   `<div class="service-box">`
+
     `<i class="fa fa-4x fa-diamond wow bounceIn text-primary"></i>`
+
       `<h3><a href="news.html">Read Our News / Lee Nuestras Noticias</a></h3>`
+
   `</div>`
+
 `</div>`
 
 To modify name and link:
@@ -166,14 +171,23 @@ Change the title name inside:
 Each vendor has a dedicated code block like this:
 
 `<div class="col-lg-4 col-sm-6">`
+
   `<a href="vendors.html" class="portfolio-box">`
+
     `<img src="img/portfolio/rasul_masks_650*350.jpg" class="img-responsive" alt="">`
+
       `<div class="portfolio-box-caption">`
+
         `<div class="portfolio-box-caption-content">`
+
           `<div class="project-name">Rasul</div>`
+
         `</div>`
+
       `</div>`
+
     `</a>`
+
 `</div>`
 
 Link to a different page:
