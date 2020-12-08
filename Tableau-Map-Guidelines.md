@@ -20,7 +20,7 @@ Once you have uploaded the map data your screen will transition to the Data Sour
 
 For more information about the Data Source page and some of the tasks you can perform while on it, see the topics in the [Set Up Data Sources ](https://help.tableau.com/current/pro/desktop/en-us/datasource_prepare.htm)section.
 
-#Step 2: Format your geographic data in Tableau
+## Step 2: Format your geographic data in Tableau
 
 After you set up your data source, you might need to prepare your geographic data for use in Tableau. Not all of these procedures will always be necessary to create a map view, but it's important information to know when it comes to preparing geographic data for use in Tableau.
 
@@ -42,7 +42,7 @@ For example, in this case, the Country column does not have a geographic role as
 To update your workspace and build the map On the Data Source page, click Sheet 1. The fields in the data pane are divided into measures and dimensions. The fields placed in the Dimensions section of the Data pane are often categorical data, such as Date, location, country, state, and postal code while the fields placed in the Measures section of the Data pane are often quantitative data, such as infraction fee. 
 
 
-#Step 4: Create a geographic hierarchy 
+## Step 3: Create a geographic hierarchy 
 Now that you are in the worksheet space, you can create geographic hierarchies. This is not required to create a map view, but creating a geographic hierarchy will allow you to quickly drill into the levels of geographic detail your data contains, in the order you specify.
 
 **To create a geographic hierarchy:**
@@ -54,7 +54,7 @@ At the bottom of the Dimensions section, the Mapping Items hierarchy is created 
 
 In the Data pane, drag the State field to the hierarchy and place it below the Country field, and then place the Postal Code beneath the State field. 
 
-#Step 5: Build a basic map
+## Step 5: Build a basic map
 
 Now that you have connected to and joined your data, formatted your data, and built a geographic hierarchy, you are now ready to start building your map. You will start by building a basic map view.
 
@@ -64,7 +64,7 @@ The Country field is added to Detail on the Marks card, and Latitude (generated)
 
 To add more visual detail to your map you can click Map on the taskbar and then click Map layers. You click to ad streets, highways, and road as well as subway and train stations to make your map look more realistic and aesthetically pleasing. 
 
-#Step 6: Embed map on website using Tableau Public
+## Step 5: Embed map on website using Tableau Public
 
 First you will need to create a Tableau Public account using the following link: https://public.tableau.com/en-us/s/
 This platform is a free data visualization software. After signing up go back to Tableau Desktop and click 
