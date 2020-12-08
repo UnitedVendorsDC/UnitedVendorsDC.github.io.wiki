@@ -40,17 +40,58 @@ Find the line that starts with
 
 `<ul class="nav navbar-nav navbar-right">`
 
-Below these lines change the name of the page between `<li><a href="/">[Place new name here]</a></li>`
+Below these lines change the name of the page between 
 
-If pages were renamed, it is important to update the links to the pages: `<li><a href="[Insert the link to the page here as it appears in the repo]">About Us / Sobre Nosotros</a></li>`
+`<li><a href="/">[Place new name here]</a></li>`
+
+If pages were renamed, it is important to update the links to the pages: 
+
+`<li><a href="[Insert the link to the page here as it appears in the repo]">About Us / Sobre Nosotros</a></li>`
 
 ### header 
 
-To change background picture:
-- open \_sass\_base.scss
-- inside "header" change the image used in `background-image: url('../img/header_1900*1267.jpg');`
+####To change background picture:
+
+Open `\_sass\_base.scss`
+
+Inside "header" change the image used in 
+
+`background-image: url('../img/header_1900*1267.jpg');`
+
+#### To change names displayed:
+
+Open in editor `_includes/header.html`
+
+Change the name inside:
+
+<h1><span style="background-color: rgba(0,0,0,.5)">[Place new name here]</span></h1>
+
+and the English version:
+
+<p><span style="background-color: rgba(0,0,0,.5)">[Place new name here]</span></p>
+
+#### To change the button content:
+
+Insert new content inside: 
+
+<a href="#about" class="btn btn-primary btn-xl page-scroll">[New button name here]</a>
 
 ### call-to-action
+
+Open in editor `_includes/call-to-action.html`
+
+Change content inside the following lines:
+
+<h2 class="section-heading">[New title goes here]</h2>
+
+<p class="text-faded">[English description]</p>
+
+<p class="text-faded">[Description in Spanish]</p>
+                
+<a href="about.html" class="btn btn-default btn-xl">[Button name]</a>
+
+
+
 ### services
 ### portfolio
 ### aside
