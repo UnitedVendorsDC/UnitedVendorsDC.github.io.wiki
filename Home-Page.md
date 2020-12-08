@@ -50,7 +50,7 @@ If pages were renamed, it is important to update the links to the pages:
 
 ### header 
 
-####To change background picture:
+#### To change background picture:
 
 Open `\_sass\_base.scss`
 
@@ -127,5 +127,55 @@ To modify name and link:
 `<h3><a href="[new link here]">[Name of the service here]</a></h3>`
 
 ### portfolio
+
+Open in editor `_includes/portfolio.html`
+
+#### Title
+
+Find the code block:
+
+`<div class="container">`
+  `<div class="row">`
+    `<div class="col-lg-12 text-center">`
+      `<h2 class="section-heading">Our Vendors / Nuestros Vendedores</h2>`
+      `<hr class="primary">`
+    `</div>`
+  `</div>`
+`</div>`
+
+Change the title name inside:
+
+`<h2 class="section-heading">[New name here]</h2>`
+
+#### Vendor's profile
+
+Each vendor has a dedicated code block like this:
+
+`<div class="col-lg-4 col-sm-6">`
+  `<a href="vendors.html" class="portfolio-box">`
+    `<img src="img/portfolio/rasul_masks_650*350.jpg" class="img-responsive" alt="">`
+      `<div class="portfolio-box-caption">`
+        `<div class="portfolio-box-caption-content">`
+          `<div class="project-name">Rasul</div>`
+        `</div>`
+      `</div>`
+    `</a>`
+`</div>`
+
+Link to a different page:
+
+`<a href="[Page address]" class="portfolio-box">`
+
+Place new picture in the `img/portfolio` folder and update the picture name here:
+
+`<img src="img/portfolio/[New picture name]" class="img-responsive" alt="">`
+
+Change the vendor's name here:
+
+`<div class="project-name">[Vendor's name]</div>`
+
+
+
+
 ### aside
 ### contact
