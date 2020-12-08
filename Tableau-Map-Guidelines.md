@@ -6,3 +6,16 @@ First you will need to download Tableau desktop using the following link: https:
 ## Step 1: Connect to your data
 The first thing you see after you open Tableau Desktop is the start page. Here, you select the connector (how you will connect to your data) that you want to use.
 
+The start page gives you several options to choose from:
+
+A. Tableau icon. Click  in the upper left-hand corner of any page to toggle between the start page and the authoring workspace.
+B. Connect pane. Under Connect, you can:
+
+Connect to data that is stored in a file, such as Microsoft Excel, PDF, Spatial files, and more.
+Connect to data that is stored on a server, such as Tableau Server, Microsoft SQL Server, Google Analytics, and more.
+Connect to a data source that you’ve connected to before.
+
+In the Connect pane, under To a file, click Microsoft Excel -  to upload and connect to the the map data that is saved on your local PC. 
+
+
+
