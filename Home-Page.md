@@ -135,12 +135,19 @@ Open in editor `_includes/portfolio.html`
 Find the code block:
 
 `<div class="container">`
+
   `<div class="row">`
+
     `<div class="col-lg-12 text-center">`
+
       `<h2 class="section-heading">Our Vendors / Nuestros Vendedores</h2>`
+
       `<hr class="primary">`
+
     `</div>`
+
   `</div>`
+
 `</div>`
 
 Change the title name inside:
@@ -173,9 +180,6 @@ Place new picture in the `img/portfolio` folder and update the picture name here
 Change the vendor's name here:
 
 `<div class="project-name">[Vendor's name]</div>`
-
-
-
 
 ### aside
 ### contact
