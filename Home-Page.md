@@ -20,12 +20,30 @@ Here, you will find all the needs for the website, how to move the code from the
 
 ### head
 Open in editor `_includes/head.html`
+
 Find the line `<title>Vendedores Unidos</title>`
-Change the content inside `<title> </title>`.
 
-
+Change the content inside `<title> </title>`
 
 ### nav
+Open in editor `_includes/nav.html`
+
+#### To change "United Vendors DC"
+Find the line `<a class="navbar-brand page-scroll" href="/">United Vendors DC</a>`
+
+Change the content inside `<a class="navbar-brand page-scroll" href="/"> </a>`
+
+#### To change Menu items
+Find the line that starts with 
+
+`<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">`
+
+`<ul class="nav navbar-nav navbar-right">`
+
+Below these lines change the name of the page between `<li><a href="/">[Place new name here]</a></li>`
+
+If pages were renamed, it is important to update the links to the pages: `<li><a href="[Insert the link to the page here as it appears in the repo]">About Us / Sobre Nosotros</a></li>`
+
 ### header 
 
 To change background picture:
