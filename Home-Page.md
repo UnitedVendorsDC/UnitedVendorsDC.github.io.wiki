@@ -90,9 +90,42 @@ Change content inside the following lines:
                 
 <a href="about.html" class="btn btn-default btn-xl">[Button name]</a>
 
-
-
 ### services
+
+Open in editor `_includes/services.html`
+
+#### To change title 
+
+Find code that says:
+
+`<div class="container">`
+  `<div class="row">`
+    `<div class="col-lg-12 text-center">`
+      `<h2 class="section-heading">What We Do / Lo Que Hacemos</h2>`
+      `<hr class="primary">`
+    `</div>`
+  `</div>`
+`</div>`
+
+Change the title here:
+
+`<h2 class="section-heading">[New title here]</h2>`
+
+#### To change services
+
+Each block of code contains a different service, here is an example of a block and how to modify the content:
+
+`<div class="col-lg-3 col-md-6 text-center">`
+  `<div class="service-box">`
+    `<i class="fa fa-4x fa-diamond wow bounceIn text-primary"></i>`
+      `<h3><a href="news.html">Read Our News / Lee Nuestras Noticias</a></h3>`
+  `</div>`
+`</div>`
+
+To modify name and link:
+
+`<h3><a href="[new link here]">[Name of the service here]</a></h3>`
+
 ### portfolio
 ### aside
 ### contact
