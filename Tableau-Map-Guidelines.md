@@ -54,7 +54,7 @@ At the bottom of the Dimensions section, the Mapping Items hierarchy is created 
 
 In the Data pane, drag the State field to the hierarchy and place it below the Country field, and then place the Postal Code beneath the State field. 
 
-## Step 5: Build a basic map
+## Step 4: Build a basic map
 
 Now that you have connected to and joined your data, formatted your data, and built a geographic hierarchy, you are now ready to start building your map. You will start by building a basic map view.
 
