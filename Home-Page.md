@@ -18,7 +18,8 @@ Here, you will find all the needs for the website, how to move the code from the
 
 ## How to change it
 
-- "head" 
+### "head" 
+Open in editor `_includes/head.html`
 - "nav"
 - "header" 
 
