@@ -99,12 +99,19 @@ Open in editor `_includes/services.html`
 Find code that says:
 
 `<div class="container">`
+
   `<div class="row">`
+
     `<div class="col-lg-12 text-center">`
+
       `<h2 class="section-heading">What We Do / Lo Que Hacemos</h2>`
+
       `<hr class="primary">`
+
     `</div>`
+
   `</div>`
+
 `</div>`
 
 Change the title here:
