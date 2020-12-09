@@ -1,6 +1,4 @@
-# Content of Website
-
-Welcome to the UnitedVendorsDC.github.io wiki!
+# Content of the Front Page
 
 Here, you will find all the needs for the website, how to move the code from the website, and much more! 
 
