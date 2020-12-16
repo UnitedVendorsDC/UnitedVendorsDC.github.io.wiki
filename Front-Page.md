@@ -12,6 +12,7 @@ Here, you will find all the needs for the website, how to move the code from the
 - "portfolio" list a "vendor of the month" with links to the "vendors" page;
 - "aside" link to download the full report can be here;
 - "contact" links to the contact information can be posted here;
+- "footer" contribution links
 - "scripts" please don't change.
 
 ## How to change it
@@ -204,3 +205,6 @@ Change the vendor's name here:
 
 ### aside
 ### contact
+
+### footer 
+Containd contribution links
