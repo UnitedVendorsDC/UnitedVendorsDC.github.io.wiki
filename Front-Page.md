@@ -56,6 +56,8 @@ Inside "header" change the image used in
 
 `background-image: url('../img/header_1900*1267.jpg');`
 
+[Photo by Roman Arkhipov](https://unsplash.com/@lomogee?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
+
 #### To change names displayed:
 
 Open in editor `_includes/header.html`
