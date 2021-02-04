@@ -5,7 +5,7 @@ Here, you will find all the needs for the website, how to move the code from the
 ## The front page is divided into several containers: 
 
 - "head" contains the title of the website that's being displayed in the browser and other important information;
-- "nav" navigation menu;
+- "nav" logo and navigation menu;
 - "header" background picture, name of the website, and a button "Find out more";
 - "call-to-action" short about us and a link to the "about" page;
 - "services" what we do and a couple of links to the petition, report, news, and solution;
